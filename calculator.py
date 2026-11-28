@@ -14,5 +14,5 @@ elifoperator = "/"
 print(num1 / num2)
 
 
-print("Thank youu")
+print("Thank youuu")
 
